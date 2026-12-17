@@ -2,7 +2,7 @@
 
 <br/>
 
-I work where digital logic meets real hardware — **designing FPGA logic in VHDL, building automated test equipment, and finding out why hardware fails**. I spent three and a half years as a navigation & GNSS specialist, developing FPGA logic and VHDL / Python automation. 
+I work where digital logic meets real hardware — **designing FPGA logic in VHDL, building automated test equipment, and finding out why hardware fails**. I spent three and a half years in a navigation & GNSS specialized team, developing FPGA logic and VHDL / Python automation. 
 
 Off the clock I keep building: multi-agent AI systems, productivity tools, and games in Unreal Engine and Blender.
 
